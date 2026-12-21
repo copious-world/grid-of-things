@@ -113,13 +113,18 @@
         "main_type" : "products",
         "title_role_field" : "title",
         "tpl_dir" : "tpl_m",
-        "entrys_entry_classes" : [ "products", "drafts", "published", "trash" ],
-        "entries_list_classes" : [ "drafts", "published", "trash" ],
+        "entrys_entry_classes" : [ "products", "cart", "drafts", "published", "removed", "balance", "complete", "outstanding", "problems"  ],
+        "entries_list_classes" : [  "cart", "drafts", "published", "removed", "balance", "complete", "outstanding", "problems"  ],
         "entrys_types_to_titles" : {
             "products" : "<b>market place</b>",
+            "cart" : "<b>Shopping Cart</b>",
             "drafts" : "<b>Drafts</b>",
             "published" : "<b>Published</b>",
-            "trash" : "<b>Trash</b>"
+            "removed" : "<b>Removed</b>",
+            "balance" : "<b>Balance</b>",
+            "complete" : "<b>Complete</b>", 
+            "outstanding" : "<b>Outstanding</b>", 
+            "problems" : "<b>Problems</b>"
         },
         "entrys_entry_proto" : {
             "id" : 1,
@@ -164,6 +169,7 @@
                 "offer for sale" : { "action" : "entrys_entry_create()", "template" : "simple_action"},
                 "drafts" : { "action" : "entrys_entry_switch_to", "template" : "switch_to_el"},
                 "published" : { "action" : "entrys_entry_switch_to", "template" : "switch_to_el"},
+                "removed" : { "action" : "entrys_entry_switch_to", "template" : "switch_to_el"},
                 "spacer1" : "shadow_line",
                 "balance" : { "action" : "entrys_entry_switch_to", "template" : "switch_to_el"}
             }, 

@@ -361,13 +361,28 @@
 	.products_check_select {
 		border:solid 1px rgba(255, 0, 0, 0.438);
 	}
+	.cart_check_select {
+		border:solid 1px rgba(255, 0, 0, 0.438);
+	}
 	.drafts_check_select {
 		border:solid 1px rgba(255, 0, 0, 0.438);
 	}
 	.published_check_select {
 		border:solid 1px rgba(255, 0, 0, 0.438);
 	}
-	.trash_check_select {
+	.removed_check_select {
+		border:solid 1px rgba(255, 0, 0, 0.438);
+	}
+	.balance_check_select {
+		border:solid 1px rgba(255, 0, 0, 0.438);
+	}
+	.complete_check_select {
+		border:solid 1px rgba(255, 0, 0, 0.438);
+	}
+	.outstanding_check_select {
+		border:solid 1px rgba(255, 0, 0, 0.438);
+	}
+	.problems_check_select {
 		border:solid 1px rgba(255, 0, 0, 0.438);
 	}
 
@@ -400,6 +415,32 @@
     }
 
 
+
+    /* cart list */
+    .entrys-entry-cart {
+        background-color: white;
+    }
+    .entrys-entry-cart tr:hover td, tr:hover th {
+        background-color: #e0e0e0;
+    }
+    .entrys-entry-cart > thead  th { 
+        background-color: #e6f0d4ff; 
+    }
+    .cart-checkbox-th { background-color: white; cursor: pointer; width: 5%;}
+    .cart-subject-th { background-color: white; cursor: pointer; width: 33%; }
+    .cart-date-th { background-color: white; cursor: pointer; width: 33%; }
+    /* ----   */
+    .cart-checkbox-cell { background-color: white; cursor: pointer; width: 5%; }
+    .cart-subject-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+    .cart-date-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+
+    .entrys-entry-cart th > button {
+        color: navy;
+    }
+    .entrys-entry-cart th > button:hover {
+        color: green;
+        background-color: #f7fddcff;
+    }
 
     /* drafts list */
     .entrys-entry-drafts {
@@ -453,28 +494,132 @@
         background-color: #f7fddcff;
     }
 
-    /* trash list */
-    .entrys-entry-trash {
+    /* removed list */
+    .entrys-entry-removed {
         background-color: white;
     }
-    .entrys-entry-trash tr:hover td, tr:hover th {
+    .entrys-entry-removed tr:hover td, tr:hover th {
         background-color: #e0e0e0;
     }
-    .entrys-entry-trash > thead  th { 
+    .entrys-entry-removed > thead  th { 
         background-color: #e6f0d4ff; 
     }
-    .trash-checkbox-th { background-color: white; cursor: pointer; width: 5%;}
-    .trash-subject-th { background-color: white; cursor: pointer; width: 33%; }
-    .trash-date-th { background-color: white; cursor: pointer; width: 33%; }
+    .removed-checkbox-th { background-color: white; cursor: pointer; width: 5%;}
+    .removed-subject-th { background-color: white; cursor: pointer; width: 33%; }
+    .removed-date-th { background-color: white; cursor: pointer; width: 33%; }
     /* ----   */
-    .trash-checkbox-cell { background-color: white; cursor: pointer; width: 5%; }
-    .trash-subject-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
-    .trash-date-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+    .removed-checkbox-cell { background-color: white; cursor: pointer; width: 5%; }
+    .removed-subject-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+    .removed-date-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
 
-    .entrys-entry-trash th > button {
+    .entrys-entry-removed th > button {
         color: navy;
     }
-    .entrys-entry-trash th > button:hover {
+    .entrys-entry-removed th > button:hover {
+        color: green;
+        background-color: #f7fddcff;
+    }
+
+    /* balance list */
+    .entrys-entry-balance {
+        background-color: white;
+    }
+    .entrys-entry-balance tr:hover td, tr:hover th {
+        background-color: #e0e0e0;
+    }
+    .entrys-entry-balance > thead  th { 
+        background-color: #e6f0d4ff; 
+    }
+    .balance-checkbox-th { background-color: white; cursor: pointer; width: 5%;}
+    .balance-subject-th { background-color: white; cursor: pointer; width: 33%; }
+    .balance-date-th { background-color: white; cursor: pointer; width: 33%; }
+    /* ----   */
+    .balance-checkbox-cell { background-color: white; cursor: pointer; width: 5%; }
+    .balance-subject-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+    .balance-date-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+
+    .entrys-entry-balance th > button {
+        color: navy;
+    }
+    .entrys-entry-balance th > button:hover {
+        color: green;
+        background-color: #f7fddcff;
+    }
+
+    /* complete list */
+    .entrys-entry-complete {
+        background-color: white;
+    }
+    .entrys-entry-complete tr:hover td, tr:hover th {
+        background-color: #e0e0e0;
+    }
+    .entrys-entry-complete > thead  th { 
+        background-color: #e6f0d4ff; 
+    }
+    .complete-checkbox-th { background-color: white; cursor: pointer; width: 5%;}
+    .complete-subject-th { background-color: white; cursor: pointer; width: 33%; }
+    .complete-date-th { background-color: white; cursor: pointer; width: 33%; }
+    /* ----   */
+    .complete-checkbox-cell { background-color: white; cursor: pointer; width: 5%; }
+    .complete-subject-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+    .complete-date-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+
+    .entrys-entry-complete th > button {
+        color: navy;
+    }
+    .entrys-entry-complete th > button:hover {
+        color: green;
+        background-color: #f7fddcff;
+    }
+
+    /* outstanding list */
+    .entrys-entry-outstanding {
+        background-color: white;
+    }
+    .entrys-entry-outstanding tr:hover td, tr:hover th {
+        background-color: #e0e0e0;
+    }
+    .entrys-entry-outstanding > thead  th { 
+        background-color: #e6f0d4ff; 
+    }
+    .outstanding-checkbox-th { background-color: white; cursor: pointer; width: 5%;}
+    .outstanding-subject-th { background-color: white; cursor: pointer; width: 33%; }
+    .outstanding-date-th { background-color: white; cursor: pointer; width: 33%; }
+    /* ----   */
+    .outstanding-checkbox-cell { background-color: white; cursor: pointer; width: 5%; }
+    .outstanding-subject-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+    .outstanding-date-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+
+    .entrys-entry-outstanding th > button {
+        color: navy;
+    }
+    .entrys-entry-outstanding th > button:hover {
+        color: green;
+        background-color: #f7fddcff;
+    }
+
+    /* problems list */
+    .entrys-entry-problems {
+        background-color: white;
+    }
+    .entrys-entry-problems tr:hover td, tr:hover th {
+        background-color: #e0e0e0;
+    }
+    .entrys-entry-problems > thead  th { 
+        background-color: #e6f0d4ff; 
+    }
+    .problems-checkbox-th { background-color: white; cursor: pointer; width: 5%;}
+    .problems-subject-th { background-color: white; cursor: pointer; width: 33%; }
+    .problems-date-th { background-color: white; cursor: pointer; width: 33%; }
+    /* ----   */
+    .problems-checkbox-cell { background-color: white; cursor: pointer; width: 5%; }
+    .problems-subject-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+    .problems-date-cell { background-color: white; cursor: pointer; width: 33%; padding-left: 4%; }
+
+    .entrys-entry-problems th > button {
+        color: navy;
+    }
+    .entrys-entry-problems th > button:hover {
         color: green;
         background-color: #f7fddcff;
     }
@@ -1103,21 +1248,31 @@ span {
     //
     
 	import products_template from "./tpl_m/partial/products_list.js";
+	import cart_template from "./tpl_m/partial/cart_list.js";
 	import drafts_template from "./tpl_m/partial/drafts_list.js";
 	import published_template from "./tpl_m/partial/published_list.js";
-	import trash_template from "./tpl_m/partial/trash_list.js";
+	import removed_template from "./tpl_m/partial/removed_list.js";
+	import balance_template from "./tpl_m/partial/balance_list.js";
+	import complete_template from "./tpl_m/partial/complete_list.js";
+	import outstanding_template from "./tpl_m/partial/outstanding_list.js";
+	import problems_template from "./tpl_m/partial/problems_list.js";
     //
     import attachment_view_template from "./tpl_m/partial/attachment_view.js"
-    import attachment_edit_template from "./tpl_w/partial/attachment_edit.js"
+    import attachment_edit_template from "./tpl_m/partial/attachment_edit.js"
     //
     import tab_controller from "./tpl_m/partial/selected_entries_tab.js"  // tabs in the view
     import edit_properties from "./tpl_m/partial/edit_properties.js"  // tabs in the view
 
     let entrys_entry_imports = { 
 		"products" : products_template,
+		"cart" : cart_template,
 		"drafts" : drafts_template,
 		"published" : published_template,
-		"trash" : trash_template
+		"removed" : removed_template,
+		"balance" : balance_template,
+		"complete" : complete_template,
+		"outstanding" : outstanding_template,
+		"problems" : problems_template
     }
 
     let attachment_imports = {
@@ -1125,9 +1280,9 @@ span {
         'edit' : attachment_edit_template
     }
 
-    //  ["products","drafts","published","trash"]
+    //  ["products","cart","drafts","published","removed","balance","complete","outstanding","problems"]
     //
-    let entrys_entry_classes = ["products","drafts","published","trash"]
+    let entrys_entry_classes = ["products","cart","drafts","published","removed","balance","complete","outstanding","problems"]
     let entrys_entry_management = {}
 
     for ( let mtype of entrys_entry_classes ) {
@@ -1182,7 +1337,7 @@ span {
     }
 
     window._x_share_entrys_entry_managers = entrys_entry_management
-    window._x_share_entrys_entry_classes = ["products","drafts","published","trash"]
+    window._x_share_entrys_entry_classes = ["products","cart","drafts","published","removed","balance","complete","outstanding","problems"]
 
     window._x_share_attachment_managers = attachment_management
     window._x_share_attachment_classes = ['view','edit']
@@ -1192,9 +1347,14 @@ span {
 
     const entrys_types_to_titles = {
     "products": "<b>market place</b>",
+    "cart": "<b>Shopping Cart</b>",
     "drafts": "<b>Drafts</b>",
     "published": "<b>Published</b>",
-    "trash": "<b>Trash</b>"
+    "removed": "<b>Removed</b>",
+    "balance": "<b>Balance</b>",
+    "complete": "<b>Complete</b>",
+    "outstanding": "<b>Outstanding</b>",
+    "problems": "<b>Problems</b>"
 }
 
     const capitalize = ([first, ...rest]) => 
@@ -1267,6 +1427,7 @@ span {
 <li><button onclick="entrys_entry_create()" >offer for sale</button></li>
 <li><button onclick="entrys_entry_switch_to('drafts')" >drafts</button></li>
 <li><button onclick="entrys_entry_switch_to('published')" >published</button></li>
+<li><button onclick="entrys_entry_switch_to('removed')" >removed</button></li>
 
 				<div style="height:6px;background-color: rgba(156, 157, 165, 1);margin-bottom:6px">&nbsp;</div>
 <li><button onclick="entrys_entry_switch_to('balance')" >balance</button></li>
@@ -1541,6 +1702,23 @@ Retrieved 2026-09-09, License - CC BY-SA 4.0
 
     
 
+    <div id="cart-entries" style="display:none" >
+        <div>
+            <table class="entrys-entry-cart" style="width:100%" >
+                <thead>
+                    <th class="cart-checkbox-th"><button onclick="do_op_modal('cart')">ops</button></th>
+                    <th class="cart-subject-th">title</th>
+                    <th class="cart-date-th">time</th>
+                </thead>
+            </table>
+            <table id="list-entities-cart" class="entrys-entry-cart" style="width:100%" >
+
+            </table>
+        </div>
+    </div>
+
+
+
     <div id="drafts-entries" style="display:none" >
         <div>
             <table class="entrys-entry-drafts" style="width:100%" >
@@ -1575,16 +1753,84 @@ Retrieved 2026-09-09, License - CC BY-SA 4.0
 
 
 
-    <div id="trash-entries" style="display:none" >
+    <div id="removed-entries" style="display:none" >
         <div>
-            <table class="entrys-entry-trash" style="width:100%" >
+            <table class="entrys-entry-removed" style="width:100%" >
                 <thead>
-                    <th class="trash-checkbox-th"><button onclick="do_op_modal('trash')">ops</button></th>
-                    <th class="trash-subject-th">title</th>
-                    <th class="trash-date-th">time</th>
+                    <th class="removed-checkbox-th"><button onclick="do_op_modal('removed')">ops</button></th>
+                    <th class="removed-subject-th">title</th>
+                    <th class="removed-date-th">time</th>
                 </thead>
             </table>
-            <table id="list-entities-trash" class="entrys-entry-trash" style="width:100%" >
+            <table id="list-entities-removed" class="entrys-entry-removed" style="width:100%" >
+
+            </table>
+        </div>
+    </div>
+
+
+
+    <div id="balance-entries" style="display:none" >
+        <div>
+            <table class="entrys-entry-balance" style="width:100%" >
+                <thead>
+                    <th class="balance-checkbox-th"><button onclick="do_op_modal('balance')">ops</button></th>
+                    <th class="balance-subject-th">title</th>
+                    <th class="balance-date-th">time</th>
+                </thead>
+            </table>
+            <table id="list-entities-balance" class="entrys-entry-balance" style="width:100%" >
+
+            </table>
+        </div>
+    </div>
+
+
+
+    <div id="complete-entries" style="display:none" >
+        <div>
+            <table class="entrys-entry-complete" style="width:100%" >
+                <thead>
+                    <th class="complete-checkbox-th"><button onclick="do_op_modal('complete')">ops</button></th>
+                    <th class="complete-subject-th">title</th>
+                    <th class="complete-date-th">time</th>
+                </thead>
+            </table>
+            <table id="list-entities-complete" class="entrys-entry-complete" style="width:100%" >
+
+            </table>
+        </div>
+    </div>
+
+
+
+    <div id="outstanding-entries" style="display:none" >
+        <div>
+            <table class="entrys-entry-outstanding" style="width:100%" >
+                <thead>
+                    <th class="outstanding-checkbox-th"><button onclick="do_op_modal('outstanding')">ops</button></th>
+                    <th class="outstanding-subject-th">title</th>
+                    <th class="outstanding-date-th">time</th>
+                </thead>
+            </table>
+            <table id="list-entities-outstanding" class="entrys-entry-outstanding" style="width:100%" >
+
+            </table>
+        </div>
+    </div>
+
+
+
+    <div id="problems-entries" style="display:none" >
+        <div>
+            <table class="entrys-entry-problems" style="width:100%" >
+                <thead>
+                    <th class="problems-checkbox-th"><button onclick="do_op_modal('problems')">ops</button></th>
+                    <th class="problems-subject-th">title</th>
+                    <th class="problems-date-th">time</th>
+                </thead>
+            </table>
+            <table id="list-entities-problems" class="entrys-entry-problems" style="width:100%" >
 
             </table>
         </div>
@@ -1942,10 +2188,10 @@ Retrieved 2026-09-09, License - CC BY-SA 4.0
 		"category" : "cecks",
 		"title" : "much to do with tests",
 		"recipient" : "market",
-		"date" : "11/18/2026, 3:07:20 PM",
-		"timestamp" : 1795043240622,
-		"created_when" : "11/18/2026, 3:07:20 PM",
-		"updated_when" : "11/18/2026, 3:07:20 PM",
+		"date" : "11/19/2026, 3:43:31 PM",
+		"timestamp" : 1795131811776,
+		"created_when" : "11/19/2026, 3:43:31 PM",
+		"updated_when" : "11/19/2026, 3:43:31 PM",
 		"description" : "this is a test",
 		"score" : 1,
 		"keys" : "sensless,common,often",
@@ -1960,8 +2206,8 @@ Retrieved 2026-09-09, License - CC BY-SA 4.0
 		"id" : 1,
 		"email" : "",
 		"name" : "",
-		"date" : "11/18/2026, 3:07:20 PM",
-		"timestamp" : 1795043240622,
+		"date" : "11/19/2026, 3:43:31 PM",
+		"timestamp" : 1795131811777,
 		"text" : "",
 		"_count_edits" : 0,
 		"_saved_updates" : []
@@ -3069,6 +3315,19 @@ Retrieved 2026-09-09, License - CC BY-SA 4.0
     
 
     //
+    function view_from_cart(msg_id) {
+        let sect_box = `#entrys_entry_view`
+        let msg_view = document.getElementById("entrys_entry_message_contents")
+        if ( msg_view ) {
+            update_entrys_entry_properties_view("cart",msg_id)
+            let clear_text = get_text_from_store("cart",msg_id)
+            msg_view.innerHTML = `picked message id = ${msg_id} <br> ${clear_text}`
+        }
+        pinBox(sect_box)
+    }
+
+
+    //
     function view_from_drafts(msg_id) {
         let sect_box = `#entrys_entry_view`
         let msg_view = document.getElementById("entrys_entry_message_contents")
@@ -3095,12 +3354,64 @@ Retrieved 2026-09-09, License - CC BY-SA 4.0
 
 
     //
-    function view_from_trash(msg_id) {
+    function view_from_removed(msg_id) {
         let sect_box = `#entrys_entry_view`
         let msg_view = document.getElementById("entrys_entry_message_contents")
         if ( msg_view ) {
-            update_entrys_entry_properties_view("trash",msg_id)
-            let clear_text = get_text_from_store("trash",msg_id)
+            update_entrys_entry_properties_view("removed",msg_id)
+            let clear_text = get_text_from_store("removed",msg_id)
+            msg_view.innerHTML = `picked message id = ${msg_id} <br> ${clear_text}`
+        }
+        pinBox(sect_box)
+    }
+
+
+    //
+    function view_from_balance(msg_id) {
+        let sect_box = `#entrys_entry_view`
+        let msg_view = document.getElementById("entrys_entry_message_contents")
+        if ( msg_view ) {
+            update_entrys_entry_properties_view("balance",msg_id)
+            let clear_text = get_text_from_store("balance",msg_id)
+            msg_view.innerHTML = `picked message id = ${msg_id} <br> ${clear_text}`
+        }
+        pinBox(sect_box)
+    }
+
+
+    //
+    function view_from_complete(msg_id) {
+        let sect_box = `#entrys_entry_view`
+        let msg_view = document.getElementById("entrys_entry_message_contents")
+        if ( msg_view ) {
+            update_entrys_entry_properties_view("complete",msg_id)
+            let clear_text = get_text_from_store("complete",msg_id)
+            msg_view.innerHTML = `picked message id = ${msg_id} <br> ${clear_text}`
+        }
+        pinBox(sect_box)
+    }
+
+
+    //
+    function view_from_outstanding(msg_id) {
+        let sect_box = `#entrys_entry_view`
+        let msg_view = document.getElementById("entrys_entry_message_contents")
+        if ( msg_view ) {
+            update_entrys_entry_properties_view("outstanding",msg_id)
+            let clear_text = get_text_from_store("outstanding",msg_id)
+            msg_view.innerHTML = `picked message id = ${msg_id} <br> ${clear_text}`
+        }
+        pinBox(sect_box)
+    }
+
+
+    //
+    function view_from_problems(msg_id) {
+        let sect_box = `#entrys_entry_view`
+        let msg_view = document.getElementById("entrys_entry_message_contents")
+        if ( msg_view ) {
+            update_entrys_entry_properties_view("problems",msg_id)
+            let clear_text = get_text_from_store("problems",msg_id)
             msg_view.innerHTML = `picked message id = ${msg_id} <br> ${clear_text}`
         }
         pinBox(sect_box)
